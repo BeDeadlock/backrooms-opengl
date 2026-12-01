@@ -1,0 +1,14 @@
+# Build output
+build/
+out/
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Raw captures
+screenshots/*.bmp
+
+# Intermediate images used only to build the docx
+docs/.embed/
